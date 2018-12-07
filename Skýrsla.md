@@ -1,7 +1,7 @@
-#Skýrsla lokaverkefni
-##Ágúst & Bjarki
+# Skýrsla lokaverkefni<br>
+## Ágúst & Bjarki<br>
 
-###Verkefnið okkar er z-tec siri 
+### Verkefnið okkar er z-tec siri 
 
 
 
